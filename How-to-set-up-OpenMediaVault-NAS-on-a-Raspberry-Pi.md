@@ -1,3 +1,5 @@
+![](https://cdn.pimylifeup.com/wp-content/uploads/2020/04/Raspberry-Pi-OpenMediaVault-Thumbnail.jpg)
+
 Follow the instructions in this somewhat complete [**tutorial**](https://www.youtube.com/watch?v=gyMpI8csWis&t=362s).
 
 1. With [**Raspberry Pi Imager**](https://www.raspberrypi.com/software/) install `Raspberry PI OS Lite (64-bit)` on a Micro SD card.
