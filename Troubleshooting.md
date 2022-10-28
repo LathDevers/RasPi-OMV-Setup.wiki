@@ -88,51 +88,53 @@ $ sudo rm -r /var/lib/docker/
    └─mmcblk0p2 179:2    0  14.6G  0 part /
    ```
 
-```bash
-sudo fdisk /dev/mmcblk0
-```
+   Start `fdisk`:
 
-Use the **parted** (partition editor) tool to resize the partitions.
+   ```bash
+   sudo fdisk /dev/mmcblk0
+   ```
 
-```bash
-$ sudo parted /dev/mmcblk0
- (parted) unit chs
- (parted) print
- Disk /dev/mmcblk0: 121535,3,31
- Sector size (logical/physical): 512B/512B
- BIOS cylinder,head,sector geometry: 121536,4,32.  Each cylinder is 65.5kB.
- Partition Table: msdos
+   Use the **parted** (partition editor) tool to resize the partitions.
+
+   ```bash
+   $ sudo parted /dev/mmcblk0
+    (parted) unit chs
+    (parted) print
+    Disk /dev/mmcblk0: 121535,3,31
+    Sector size (logical/physical): 512B/512B
+    BIOS cylinder,head,sector geometry: 121536,4,32.  Each cylinder is 65.5kB.
+    Partition Table: msdos
  
- Number  Start      End         Type     File system     Flags
-  1      16,0,0     1215,3,31   primary  fat32           lba
-  2      1232,0,0   26671,3,31  primary  ext4
-```
+    Number  Start      End         Type     File system     Flags
+     1      16,0,0     1215,3,31   primary  fat32           lba
+     2      1232,0,0   26671,3,31  primary  ext4
+   ```
 
-```bash
-(parted) rm 2
-(parted) mkpart primary 1232,0,0 121534,3,31
-(parted) quit
-```
+   ```bash
+   (parted) rm 2
+   (parted) mkpart primary 1232,0,0 121534,3,31
+   (parted) quit
+   ```
 
-Reboot
+   Reboot
 
-```bash
-sudo shutdown -r now
-```
+   ```bash
+   sudo shutdown -r now
+   ```
 
-Grow the file system
+   Grow the file system
 
-```bash
-sudo resize2fs /dev/mmcblk0p2
-```
+   ```bash
+   sudo resize2fs /dev/mmcblk0p2
+   ```
 
-This will take a few minutes, depending on the size and speed of your SD card.
+   This will take a few minutes, depending on the size and speed of your SD card.
 
-When it is done, you can check the new size with:
+   When it is done, you can check the new size with:
 
-```bash
-df
-```
+   ```bash
+   df
+   ```
 
 *Source: https://elinux.org/RPi_Resize_Flash_Partitions#Manually_resizing_the_SD_card_on_Raspberry_Pi*
 
