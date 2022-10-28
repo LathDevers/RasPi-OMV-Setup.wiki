@@ -94,7 +94,7 @@ $ sudo rm -r /var/lib/docker/
    sudo fdisk /dev/mmcblk0
    ```
 
-   Use the **parted** (partition editor) tool to resize the partitions.
+   Use the `parted` (partition editor) tool to resize the partitions.
 
    ```bash
    $ sudo parted /dev/mmcblk0
