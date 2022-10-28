@@ -1,3 +1,5 @@
+![](https://m.media-amazon.com/images/I/91oP1PxcmcL.png)
+
 # Installation of Plex Media Server with docker-compose
 
 Find source [**here**](https://forum.openmediavault.org/index.php?thread/28685-how-to-install-plex-media-server-pms-container-using-omv-and-docker-compose/).
