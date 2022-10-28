@@ -130,14 +130,14 @@ sudo mkntfs -f /dev/sdb2
 
 > ⚠️ The `parted mkpart` command does <u>not</u> make file system, even if you specify `ext4` and `ntfs` or other in the same line! Don't let it fool you!
 
-# Useful commands
+### Useful commands
 
 ```bash
 lsblk # prints disks
 sudo fdisk -l /dev/sdb # prints start-end sectors for partitions
 ```
 
-# Useful links:
+### Useful links:
 
 https://linuxhint.com/parted_linux/ \
 http://woshub.com/parted-create-manage-disk-partitions-linux/ \
