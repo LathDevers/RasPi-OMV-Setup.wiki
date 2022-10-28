@@ -115,8 +115,8 @@ sudo systemctl restart netatalk
 
 ||MacOS|Windows|
 |:---:|:---:|:---:|
-|SMB|![](https://raw.githubusercontent.com/LathDevers/RasPi-OMV-Setup/master/Screenshot%202022-10-26%20at%2022.07.52.png?token=GHSAT0AAAAAAB2P5E2KS2TIVPE36U6KUQKCY23U26A)|![](https://raw.githubusercontent.com/LathDevers/RasPi-OMV-Setup/master/Screenshot%202022-10-27%20at%2013.50.46.png?token=GHSAT0AAAAAAB2P5E2LO5KVAT7NZY3EU3YUY23U3ZA)|
-AFP|![](https://raw.githubusercontent.com/LathDevers/RasPi-OMV-Setup/master/Screenshot%202022-10-28%20at%2010.03.51.png?token=GHSAT0AAAAAAB2P5E2KCVLLYNVWSUNIDVU4Y23U4EQ)||
+|SMB|![](https://github.com/LathDevers/RasPi-OMV-Setup/blob/master/Screenshot%202022-10-26%20at%2022.07.52.png)|![](https://github.com/LathDevers/RasPi-OMV-Setup/blob/master/Screenshot%202022-10-27%20at%2013.50.46.png)|
+AFP|![](https://github.com/LathDevers/RasPi-OMV-Setup/blob/master/Screenshot%202022-10-28%20at%2010.03.51.png)||
 
 # [**How-To Install Wireguard (VPN) in docker**](https://forum.openmediavault.org/index.php?thread/40438-how-to-install-wireguard-vpn-in-docker-server-mode/)
 
