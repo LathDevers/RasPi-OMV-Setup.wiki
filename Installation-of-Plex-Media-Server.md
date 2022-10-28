@@ -1,5 +1,10 @@
 ![](https://m.media-amazon.com/images/I/91oP1PxcmcL.png)
 
+> First, much sooner than even building a NAS, I've played around with Kodi. I've recently found some sources, that imply, that Kodi [**could be installed server-side**](https://www.servermania.com/kb/articles/install-kodi/) on the Raspberry itself. However, when somebody first meets Kodi, and even later on, one finds, that Kodi is most used, maybe even [**meant to be used as a client-side service**](https://www.kodinerds.net/index.php/Thread/68716-OMV-5-KODI/). This has however caused many issues, especially since I was all the time changing something about the media source during setting up my DIY NAS.
+> For example, every time something has changed about the media source path, all the movies appeared twice in Kodi.
+>
+> You may want to take a look at another interesting alternative, it's called [**Jellyfin**](https://jellyfin.org).
+
 # Installation of Plex Media Server with docker-compose
 
 Find source [**here**](https://forum.openmediavault.org/index.php?thread/28685-how-to-install-plex-media-server-pms-container-using-omv-and-docker-compose/).
