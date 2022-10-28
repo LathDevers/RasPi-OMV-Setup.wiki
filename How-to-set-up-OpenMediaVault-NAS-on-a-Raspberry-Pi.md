@@ -104,9 +104,9 @@ time machine = yes
 *Source: https://forum.openmediavault.org/index.php?thread/43750-afp-on-omv-6/*
 
 ||MacOS|Windows|
-|---|---|---|
-|SMB|||
-|AFP|||
+|:---:|:---:|:---:|
+|SMB|![](https://raw.githubusercontent.com/LathDevers/RasPi-OMV-Setup/master/Screenshot%202022-10-26%20at%2022.07.52.png?token=GHSAT0AAAAAAB2P5E2KS2TIVPE36U6KUQKCY23U26A)|![](https://raw.githubusercontent.com/LathDevers/RasPi-OMV-Setup/master/Screenshot%202022-10-27%20at%2013.50.46.png?token=GHSAT0AAAAAAB2P5E2LO5KVAT7NZY3EU3YUY23U3ZA)|
+AFP|![](https://raw.githubusercontent.com/LathDevers/RasPi-OMV-Setup/master/Screenshot%202022-10-28%20at%2010.03.51.png?token=GHSAT0AAAAAAB2P5E2KCVLLYNVWSUNIDVU4Y23U4EQ)||
 
 Restart **netatalk**:
 
