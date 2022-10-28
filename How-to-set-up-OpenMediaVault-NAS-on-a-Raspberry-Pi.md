@@ -115,8 +115,8 @@ sudo systemctl restart netatalk
 
 || <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Apple_logo_grey.svg/1724px-Apple_logo_grey.svg.png" height="50" /> | <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Windows_logo_-_2021.svg/768px-Windows_logo_-_2021.svg.png" height="45" /> |
 |:---:|:---:|:---:|
-|**SMB**|<img src="https://github.com/LathDevers/RasPi-OMV-Setup/blob/master/Screenshot%202022-10-26%20at%2022.07.52.png" height="350" />|<img src="https://github.com/LathDevers/RasPi-OMV-Setup/blob/master/Screenshot%202022-10-27%20at%2013.50.46.png" height="350" />|
-|**AFP**|<img src="https://github.com/LathDevers/RasPi-OMV-Setup/blob/master/Screenshot%202022-10-28%20at%2010.03.51.png" height="350" />||
+|**SMB**|<img src="https://github.com/LathDevers/RasPi-OMV-Setup/blob/master/Screenshot%202022-10-26%20at%2022.07.52.png" height="250" />|<img src="https://github.com/LathDevers/RasPi-OMV-Setup/blob/master/Screenshot%202022-10-27%20at%2013.50.46.png" height="250" />|
+|**AFP**|<img src="https://github.com/LathDevers/RasPi-OMV-Setup/blob/master/Screenshot%202022-10-28%20at%2010.03.51.png" height="250" />||
 
 # [**How-To Install Wireguard (VPN) in docker**](https://forum.openmediavault.org/index.php?thread/40438-how-to-install-wireguard-vpn-in-docker-server-mode/)
 
