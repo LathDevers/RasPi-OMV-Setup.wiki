@@ -6,7 +6,7 @@ Find source [**here**](https://forum.openmediavault.org/index.php?thread/28685-h
 
 # Installation of Plex Media Server with OMV-Extras
 
-Finde source [**here**](https://www.wundertech.net/how-to-install-plex-on-openmediavault/).
+Find source [**here**](https://www.wundertech.net/how-to-install-plex-on-openmediavault/).
 
 1. Install OMV-Extras under **Plugins**
 
