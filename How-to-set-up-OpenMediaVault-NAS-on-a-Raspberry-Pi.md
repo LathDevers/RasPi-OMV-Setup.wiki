@@ -103,11 +103,6 @@ time machine = yes
 
 *Source: https://forum.openmediavault.org/index.php?thread/43750-afp-on-omv-6/*
 
-||MacOS|Windows|
-|:---:|:---:|:---:|
-|SMB|![](https://raw.githubusercontent.com/LathDevers/RasPi-OMV-Setup/master/Screenshot%202022-10-26%20at%2022.07.52.png?token=GHSAT0AAAAAAB2P5E2KS2TIVPE36U6KUQKCY23U26A)|![](https://raw.githubusercontent.com/LathDevers/RasPi-OMV-Setup/master/Screenshot%202022-10-27%20at%2013.50.46.png?token=GHSAT0AAAAAAB2P5E2LO5KVAT7NZY3EU3YUY23U3ZA)|
-AFP|![](https://raw.githubusercontent.com/LathDevers/RasPi-OMV-Setup/master/Screenshot%202022-10-28%20at%2010.03.51.png?token=GHSAT0AAAAAAB2P5E2KCVLLYNVWSUNIDVU4Y23U4EQ)||
-
 Restart **netatalk**:
 
 ```bash
@@ -116,9 +111,14 @@ sudo systemctl restart netatalk
 
 *Source: https://chicagodist.com/blogs/news/using-netatalk-to-share-files-between-a-raspberry-pi-and-mac*
 
-## [**How-To Install Wireguard (VPN) in docker**](https://forum.openmediavault.org/index.php?thread/40438-how-to-install-wireguard-vpn-in-docker-server-mode/)
+||MacOS|Windows|
+|:---:|:---:|:---:|
+|SMB|![](https://raw.githubusercontent.com/LathDevers/RasPi-OMV-Setup/master/Screenshot%202022-10-26%20at%2022.07.52.png?token=GHSAT0AAAAAAB2P5E2KS2TIVPE36U6KUQKCY23U26A)|![](https://raw.githubusercontent.com/LathDevers/RasPi-OMV-Setup/master/Screenshot%202022-10-27%20at%2013.50.46.png?token=GHSAT0AAAAAAB2P5E2LO5KVAT7NZY3EU3YUY23U3ZA)|
+AFP|![](https://raw.githubusercontent.com/LathDevers/RasPi-OMV-Setup/master/Screenshot%202022-10-28%20at%2010.03.51.png?token=GHSAT0AAAAAAB2P5E2KCVLLYNVWSUNIDVU4Y23U4EQ)||
 
-## Create partition on Linux
+# [**How-To Install Wireguard (VPN) in docker**](https://forum.openmediavault.org/index.php?thread/40438-how-to-install-wireguard-vpn-in-docker-server-mode/)
+
+# Create partition on Linux
 
 ```bash
 sudo parted /dev/sdb
@@ -130,20 +130,20 @@ sudo mkntfs -f /dev/sdb2
 
 > ⚠️ The `parted mkpart` command does <u>not</u> make file system, even if you specify `ext4` and `ntfs` or other in the same line! Don't let it fool you!
 
-### Useful commands
+# Useful commands
 
 ```bash
 lsblk # prints disks
 sudo fdisk -l /dev/sdb # prints start-end sectors for partitions
 ```
 
-### Useful links:
+# Useful links:
 
 https://linuxhint.com/parted_linux/ \
 http://woshub.com/parted-create-manage-disk-partitions-linux/ \
 https://www.sciencedirect.com/topics/computer-science/primary-partition
 
-### This is how to update Linux packages
+# This is how to update Linux packages
 
 ```bash
 sudo apt update && sudo apt upgrade
