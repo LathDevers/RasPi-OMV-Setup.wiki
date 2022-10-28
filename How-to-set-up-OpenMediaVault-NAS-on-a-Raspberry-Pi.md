@@ -149,3 +149,7 @@ https://www.sciencedirect.com/topics/computer-science/primary-partition
 sudo apt update && sudo apt upgrade
 sudo apt autoremove
 ```
+
+---
+
+\>> *Check out how you can set up [Plex Media Server](Installation-of-Plex-Media-Server) on your Raspberry Pi with OMV*
