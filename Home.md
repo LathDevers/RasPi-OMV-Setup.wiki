@@ -4,6 +4,6 @@ Welcome to the RasPi-OMV-Setup wiki!
 
 | | | |
 | --- | --- | --- |
-| 1 | [Setu up OMV on a Raspberry Pi](How to set up OpenMediaVault NAS on a Raspberry Pi) | Description. |
-| 2 | [Setup Plex](plex) | Description. |
+| 1 | [Setu up OMV on a Raspberry Pi](how to set up openmediavault nas on a raspberry pi) | Description. |
+| 2 | [Setup Plex](Installation of Plex Media Server) | Description. |
 | 3 | [Troubleshooting](troubleshooting) | Description. |
