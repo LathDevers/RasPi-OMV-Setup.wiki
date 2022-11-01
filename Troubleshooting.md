@@ -18,6 +18,22 @@ cd foldername
 ```
 
 > it is most probably: `/var/lib/docker` (and you can't enter the docker folder, because of permission issue)
+>
+> Here is how to enter `docker` folder: https://stackoverflow.com/questions/20813486/exploring-docker-containers-file-system
+>
+> https://forum.openmediavault.org/index.php?thread/34342-omv-drive-keeps-filling-up/
+>
+> **Suspect: big log files**
+> 
+> `docker logs [container-name]`
+> `sudo sh -c "du -ch /var/lib/docker/containers/*/*-json.log"`
+> https://stackoverflow.com/questions/42510002/docker-how-to-clear-the-logs-properly-for-a-docker-container
+>
+> https://serverfault.com/questions/637996/clearing-deleting-docker-logs
+>
+> https://blog.jongallant.com/2017/11/delete-docker-container-log-files/
+>
+> As far as I can see, log files take up only 1GB. This is not the problem...
 
 To clean up Docker space:
 
