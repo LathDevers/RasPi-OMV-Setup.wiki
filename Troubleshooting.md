@@ -35,7 +35,7 @@ cd foldername
 >
 > As far as I can see, log files take up only 1GB. This is not the problem...
 
-To clean up Docker space:
+## How to clean up Docker space:
 
 ```bash
 sudo docker system df # this will provide information
@@ -44,13 +44,13 @@ sudo docker system prune --volumes # remove unused images, stopped containers an
 
 *Source: https://forum.openmediavault.org/index.php?thread/31887-cleaning-up-dockers/*
 
-## Or move docker folder to a media disk
+## How to move docker folder to a media disk
 
 In **System** > **omv-extras** > **Docker**: change docker folder (from default `/var/lib/docker`) to one on a media disk (for example: `/srv/dev-disk-by-uuid-10C4B9617AABC62B/dusty/docker`, to find out the path, you can visit **Storage** > **Shared Folders**).
 
 > ☠️ This way CPU was working 24/7 average 80%. So I moved docker back to default, and bought a bigger SD card + [**copied**](https://www.youtube.com/watch?v=yREOajrnBIM) the OS disk to the new card.
 
-Click Save, and wait.
+Click **Save**, and wait.
 
 Install **Portainer** again.
 
@@ -64,7 +64,7 @@ sudo rm -r <dirname>
 $ sudo rm -r /var/lib/docker/
 ```
 
-# To transfer OS to a bigger SD card
+# How to transfer OS to a bigger SD card
 
 1. Download **H2testw** and **verify** your new blank SD card with it. *(This will take some time...)*
 
