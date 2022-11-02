@@ -35,7 +35,7 @@ cd foldername
 >
 > As far as I can see, log files take up only 1GB. This is not the problem...
 
-## How to clean up Docker space:
+## How to clean up Docker space
 
 ```bash
 sudo docker system df # this will provide information
