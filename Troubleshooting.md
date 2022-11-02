@@ -25,7 +25,7 @@ cd foldername
 >
 > **Suspect: big log files**
 > 
-> `docker logs [container-name]`
+> `docker logs [container-name]` \
 > `sudo sh -c "du -ch /var/lib/docker/containers/*/*-json.log"`
 > https://stackoverflow.com/questions/42510002/docker-how-to-clear-the-logs-properly-for-a-docker-container
 >
