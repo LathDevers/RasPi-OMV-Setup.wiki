@@ -5,7 +5,7 @@
 >
 > You may want to take a look at another interesting alternative, it's called [**Jellyfin**](https://jellyfin.org).
 
-> *Update 7-11-2022*: Since Docker for some reason consumed all space on the system disk and if put on another disk, the CPU was running all the time (see issues #1 and #2), I've decided to completely get rid of Docker and Portainer and, thereby, Plex and moved back to using Kodi on my TV.
+> *Update 7-11-2022*: Since Docker for some reason consumed all space on the system disk and if put on another disk, the CPU was running all the time (see issues [#1](https://github.com/LathDevers/RasPi-OMV-Setup/issues/1) and [#2](https://github.com/LathDevers/RasPi-OMV-Setup/issues/2)), I've decided to completely get rid of Docker and Portainer and, thereby, Plex and moved back to using Kodi on my TV.
 
 # Installation of Plex Media Server with docker-compose
 
