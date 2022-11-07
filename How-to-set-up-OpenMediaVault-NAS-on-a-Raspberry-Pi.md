@@ -73,4 +73,5 @@ Follow the instructions in this somewhat complete [**tutorial**](https://www.you
 
 ---
 
+\>> *Go visit this page for some [extra info](OS-Setup-Extras)*
 \>> *Check out how you can set up [Plex Media Server](Installation-of-Plex-Media-Server) on your Raspberry Pi with OMV*
