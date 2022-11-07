@@ -66,9 +66,3 @@ In the browser, go to `OMV_IP:32400/web/index.html`
 1. Sign in.
 
 2. Go through Plex media setup.
-
-To update Plex Media Server: ?
-
----
-
-\>> *On the next page I wrote the [solution to some problems](troubleshooting) I had to face during setup*
