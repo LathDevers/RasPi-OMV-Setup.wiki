@@ -4,3 +4,5 @@
 - [**Extras**](OS-Setup-Extras)
 
 [**Plex setup**](Installation-of-Plex-Media-Server)
+
+[**Kodi settings**](Kodi-settings)
