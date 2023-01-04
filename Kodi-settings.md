@@ -1,0 +1,3 @@
+## YouTube API needs personal API key configuration
+
+[Official Github page](https://github.com/anxdpanic/plugin.video.youtube/wiki/Personal-API-Keys) | [Official video tutorial (mute)](https://www.youtube.com/watch?v=4iFaY8IpTeI) | [Best configuration tutorial I've found](https://www.claudiokuenzler.com/blog/1032/how-to-watch-youtube-on-kodi-solve-403-error-google-sign-in) | [If you get Error Code 500 at second Google log in](https://stackoverflow.com/questions/37553439/500-error-with-youtube-api)
