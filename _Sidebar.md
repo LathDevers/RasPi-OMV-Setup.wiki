@@ -6,3 +6,5 @@
 [**Plex setup**](Installation-of-Plex-Media-Server)
 
 [**Kodi settings**](Kodi-settings)
+
+[**RasPi and GL.i Slate settings**](Raspberry-Pi-Settings)
