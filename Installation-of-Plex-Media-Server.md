@@ -15,7 +15,17 @@ Find source [**here**](https://forum.openmediavault.org/index.php?thread/28685-h
 
 Find source [**here**](https://www.wundertech.net/how-to-install-plex-on-openmediavault/).
 
-1. Install OMV-Extras under **Plugins**
+1. Install OMV-Extras
+
+   - ssh into RasPi with user that is in `sudo` group
+   - write `sudo su` to get root privilages
+     ```bash
+     sudo su
+     ```
+   - install omv-extras with
+     ```
+     wget -O - https://github.com/OpenMediaVault-Plugin-Developers/packages/raw/master/install | bash
+     ```
 
 2. Find **omv-extras** menu under **System** in the OMV GUI
 
