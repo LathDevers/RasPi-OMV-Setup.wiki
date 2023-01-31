@@ -18,7 +18,7 @@ Find source [**here**](https://www.wundertech.net/how-to-install-plex-on-openmed
 1. Install OMV-Extras
 
    - ssh into RasPi with user that is in `sudo` group
-   - write `sudo su` to get root privilages
+   - write `sudo su` to get root privileges
      ```bash
      sudo su
      ```
@@ -31,7 +31,7 @@ Find source [**here**](https://www.wundertech.net/how-to-install-plex-on-openmed
 
 3. Select **Docker** and **Install** it.
 
-   - change docker folder (from default `/var/lib/docker`) to one on a media disk *(for more, see **OMV Web interface throws me out immediately after login** section in this documenation)*
+   - change docker folder (from default `/var/lib/docker`) to one on a media disk *(for more, see **OMV Web interface throws me out immediately after login** section in this documentation)*
    - ☠️ This however caused the CPU to work ~80% 24/7, so moved the folder back and bought a bigger SD card + [**copied**](https://www.youtube.com/watch?v=yREOajrnBIM) the OS disk to the new card.
 
 4. After **Docker** is installed, select **Portainer** and **Install** it.
