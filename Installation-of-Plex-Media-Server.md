@@ -36,7 +36,7 @@ Find source [**here**](https://www.wundertech.net/how-to-install-plex-on-openmed
 
 4. After **Docker** is installed, select **Portainer** and **Install** it.
 
-5. Select **Open Web**
+5. Select **Open Web** or go to `http://192.168.8.133:9000`
 
 6. Create a user account
 
