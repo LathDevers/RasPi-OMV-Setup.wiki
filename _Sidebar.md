@@ -6,6 +6,7 @@
 [**Plex setup**](Installation-of-Plex-Media-Server)
 
 [**Jellyfin setup**](Installation-of-Jellyfin-Media-Server)
+- [**Plugins**](Plugins)
 
 [**Kodi settings**](Kodi-settings)
 
