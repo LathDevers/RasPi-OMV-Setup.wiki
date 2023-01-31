@@ -5,6 +5,8 @@
 
 [**Plex setup**](Installation-of-Plex-Media-Server)
 
+[**Jellyfin setup**](Installation-of-Jellyfin-Media-Server)
+
 [**Kodi settings**](Kodi-settings)
 
 [**RasPi and GL.i Slate settings**](Raspberry-Pi-Settings)
