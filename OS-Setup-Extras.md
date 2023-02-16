@@ -51,6 +51,8 @@ sudo systemctl restart netatalk
 
 # Create partition on Linux
 
+I will use [**GNU parted**](https://wiki.ubuntuusers.de/GNU_Parted/).
+
 ```bash
 sudo parted /dev/sdb
 mkpart primary ext4 0% 50%
