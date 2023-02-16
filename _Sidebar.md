@@ -20,4 +20,6 @@
 
 ## Miscellaneous
 
-5. [**RasPi and GL.i Slate settings**](Raspberry-Pi-Settings)
+5. [**RasPi settings**](Raspberry-Pi-Settings)
+
+6. [**GL.i Slate settings**](Slate-settings)
