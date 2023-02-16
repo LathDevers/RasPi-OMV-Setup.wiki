@@ -18,15 +18,3 @@ dtparam=eth_led0=14
 # Turn off Ethernet LNK LED
 dtparam=eth_led1=14
 ```
-
-# To turn off LEDs
-
-Sign into LuCI.\
-user: `root`\
-password: pwd of router
-
-LuCI -> System -> Led Configuration
-
-https://docs.gl-inet.com/en/3/tutorials/what_is_luci/
-
-https://docs.gl-inet.com/en/3/tutorials/led_customization/
