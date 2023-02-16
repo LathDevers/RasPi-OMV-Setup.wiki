@@ -15,3 +15,4 @@ Also, if you are at least somewhat new to Linux, this can be a long and tedious 
 | 3.1 | [Plugins](Plugins) | |
 | 4 | [Kodi settings](Kodi-settings) | |
 | 5 | [RasPi and GL.i Slate settings](Raspberry-Pi-Settings) | |
+| 6 | [GL.i Slate settings](Slate-settings) | |
