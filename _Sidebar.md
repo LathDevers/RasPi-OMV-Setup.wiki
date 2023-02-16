@@ -1,13 +1,21 @@
-[**Start page**](home)
+## [**Start page**](home)
+
 ---
-[**OpenMediaVault setup**](How-to-set-up-OpenMediaVault-NAS-on-a-Raspberry-Pi)
-- [**Extras**](OS-Setup-Extras)
 
-[**Plex setup**](Installation-of-Plex-Media-Server)
+## NAS
 
-[**Jellyfin setup**](Installation-of-Jellyfin-Media-Server)
-- [**Plugins**](Plugins)
+1. [**OpenMediaVault setup**](How-to-set-up-OpenMediaVault-NAS-on-a-Raspberry-Pi)\
+   1.1 [**Extras**](OS-Setup-Extras)
 
-[**Kodi settings**](Kodi-settings)
+## Media Servers
 
-[**RasPi and GL.i Slate settings**](Raspberry-Pi-Settings)
+2. [**Plex setup**](Installation-of-Plex-Media-Server)
+
+3. [**Jellyfin setup**](Installation-of-Jellyfin-Media-Server)
+   3.1 [**Plugins**](Plugins)
+
+4. [**Kodi settings**](Kodi-settings)
+
+## Miscellaneous
+
+5. [**RasPi and GL.i Slate settings**](Raspberry-Pi-Settings)
