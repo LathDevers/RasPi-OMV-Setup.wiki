@@ -1,5 +1,3 @@
-Welcome to the RasPi-OMV-Setup wiki!
-
 If you are someone like me, who owns a lot of data and for some reason doesn't want to pay for cloud storage, but also wants a more convenient way to access their data, than using an external disk all the time, then you probably already considered owning a NAS. Buying an off-the-shelf NAS is an option, but you can also build your own DIY NAS from an old laptop or an inexpensive single-board computer, like a Raspberry Pi.
 
 Also, if you are at least somewhat new to Linux, this can be a long and tedious adventure. I already watched a ton of YouTube videos in the topic and read a bunch on forums, so I thought, I could document my findings, so that not only I can find this information later, but also others, who may be in a similar situation as mine.
