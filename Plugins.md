@@ -84,4 +84,6 @@ You will probably need to install the following packages *(you can use `sudo apt
 - `imagemagick` *(for `convert`)*
   - this also installed some additional packages: `hicolor-icon-theme` `imagemagick-6-common` `imagemagick-6.q16` `libde265-0` `libheif1` `liblcms2-2` `liblqr-1-0` `libltdl7` `libmagickcore-6.q16-6` `libmagickwand-6.q16-6` `libwebpdemux2
 
-The script requires you to have all your movies inside separate folders with poster JPEGs. Also, it is not ready to deal with multi-lingual files. It'll just use the first language it reads. For these reasons, I myself ditched it. But maybe in the future, if I'll have more time, I edit the script and possibly my library for this functionality.
+The script requires you to have all your movies inside separate folders with poster JPEGs. The script will edit those JPEGs, this is a permanent change! (Possible code change could be, that it renames the original file and creates a new file with the flag overlay under the name `poster.jpg`.) Also, it is not ready to deal with multi-lingual files. It'll just use the first language it reads. For these reasons, I myself ditched it. But maybe in the future, if I'll have more time, I edit the script and possibly my library for this functionality.
+
+I also not yet fully understand, how it places the flag overlay. On first try, it put a huge flag on the top half of the poster. Possibly, the flag and poster image files must have the correct size?
