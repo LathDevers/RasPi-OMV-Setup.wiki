@@ -28,7 +28,7 @@
 
 Credits to ProductRockstars who [**posted**](https://www.reddit.com/r/jellyfin/comments/11dgmp3/script_to_add_language_overlay_to_movie_poster/) the original code on Reddit.
 
-```
+```bash
 #!/bin/bash
 MOV='/mnt_data/media/'
 OVE='/mnt_data/media/'
