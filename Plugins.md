@@ -28,6 +28,8 @@
 
 Credits to ProductRockstars who [**posted**](https://www.reddit.com/r/jellyfin/comments/11dgmp3/script_to_add_language_overlay_to_movie_poster/) the original code on Reddit.
 
+You should place the bash file somewhere on your server and execute it once. It runs in an infinite loop each day once.
+
 ```bash
 #!/bin/bash
 MOV='/mnt_data/media/'
@@ -81,3 +83,5 @@ You will probably need to install the following packages *(you can use `sudo apt
 - `libimage-exiftool-perl` *(for `exiftool`)*
 - `imagemagick` *(for `convert`)*
   - this also installed some additional packages: `hicolor-icon-theme` `imagemagick-6-common` `imagemagick-6.q16` `libde265-0` `libheif1` `liblcms2-2` `liblqr-1-0` `libltdl7` `libmagickcore-6.q16-6` `libmagickwand-6.q16-6` `libwebpdemux2
+
+The script requires you to have all your movies inside separate folders with poster JPEGs. Also, it is not ready to deal with multi-lingual files. It'll just use the first language it reads. For these reasons, I myself ditched it. But maybe in the future, if I'll have more time, I edit the script and possibly my library for this functionality.
