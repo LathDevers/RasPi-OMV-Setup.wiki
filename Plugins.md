@@ -23,3 +23,61 @@
 6. Then in the menu at the bottom, click **Scheduled Tasks** and click the `play` button at **Detect Introductions** task
 
    - this may take a while, depending on the size of your media library (in my case, it was a couple of hours)
+
+# Language flags overlay on posters
+
+Credits to ProductRockstars who [**posted**](https://www.reddit.com/r/jellyfin/comments/11dgmp3/script_to_add_language_overlay_to_movie_poster/) the original code on Reddit.
+
+```
+#!/bin/bash
+MOV='/mnt_data/media/'
+OVE='/mnt_data/media/'
+while true; do
+	cd "$MOV"
+	for dir in */; do
+		cd "$MOV$dir"
+		pwd
+
+		flink=$(readlink -f poster.jpg)
+		creatortool=$(exiftool -f -s3 -"creatortool" "$flink")
+
+		if [ "${creatortool}" != "993" ]; then
+			mlink=$(readlink -f *.mkv)
+			langs=$(ffprobe "$mlink" -show_entries stream=index:stream_tags=language -select_streams a -v 0 -of json=c=1 | jq --raw-output '.streams[].tags.language')
+
+			GER='ger'
+			DUT='dut'
+			ENG='eng'
+			HUN='hun'
+
+			case $langs in
+
+			*"$ENG"*)
+				widthposter=$(exiftool -f -s3 -"ImageWidth" "$flink")
+				convert "$OVE"dut_overlay.png -resize "$widthposter" "$OVE"dut_overlay_tmp.png
+				convert "$flink" "$OVE"dut_overlay_tmp.png -flatten "$flink"
+				chmod +644 "$flink"
+				chown nobody "$flink"
+				exiftool -creatortool="993" -overwrite_original "$flink"
+				;;
+
+			*"$GER"*)
+				widthposter=$(exiftool -f -s3 -"ImageWidth" "$flink")
+				convert "$OVE"ger_overlay.png -resize "$widthposter" "$OVE"ger_overlay_tmp.png
+				convert "$flink" "$OVE"ger_overlay_tmp.png -flatten "$flink"
+				chmod +644 "$flink"
+				chown nobody "$flink"
+				exiftool -creatortool="993" -overwrite_original "$flink"
+				;;
+			esac
+		fi
+	done
+	sleep 90000
+done
+```
+
+You will probably need to install the following packages *(you can use `sudo apt install`)*
+- `ffmpeg` *(for `ffprob`)*
+- `libimage-exiftool-perl` *(for `exiftool`)*
+- `imagemagick` *(for `convert`)*
+  - this also installed some additional packages: `hicolor-icon-theme` `imagemagick-6-common` `imagemagick-6.q16` `libde265-0` `libheif1` `liblcms2-2` `liblqr-1-0` `libltdl7` `libmagickcore-6.q16-6` `libmagickwand-6.q16-6` `libwebpdemux2
