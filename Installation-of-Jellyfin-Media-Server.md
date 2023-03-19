@@ -1,4 +1,24 @@
-![](https://play-lh.googleusercontent.com/SCsUK3hCCRqkJbmLDctNYCfehLxsS4ggD1ZPHIFrrAN1Tn9yhjmGMPep2D9lMaaa9eQi)
+<p align="center">
+<a href="https://github.com/jellyfin/jellyfin/releases">
+<img alt="Jellyfin" src="https://img.shields.io/github/release/jellyfin/jellyfin.svg?label=Jellyfin"/>
+</a>
+<a href="https://github.com/jellyfin/jellyfin-android/releases">
+<img alt="Jellyfin Android" src="https://img.shields.io/github/release/jellyfin/jellyfin-android.svg?label=Jellyfin%20Android"/>
+</a>
+<a href="https://github.com/jellyfin/jellyfin-expo/releases">
+<img alt="Jellyfin iOS" src="https://img.shields.io/github/release/jellyfin/jellyfin-expo.svg?label=Jellyfin%20iOS"/>
+</a>
+<a href="https://github.com/jellyfin/Swiftfin/releases">
+<img alt="Swiftfin" src="https://img.shields.io/github/release/jellyfin/Swiftfin?label=Swiftfin"/>
+</a>
+<a href="https://github.com/jellyfin/jarnedemeulemeester/findroid/releases">
+<img alt="Findroid" src="https://img.shields.io/github/release/jarnedemeulemeester/findroid.svg?label=Findroid"/>
+</a>
+</p>
+
+<p align="center">
+<img src="https://play-lh.googleusercontent.com/SCsUK3hCCRqkJbmLDctNYCfehLxsS4ggD1ZPHIFrrAN1Tn9yhjmGMPep2D9lMaaa9eQi"/>
+</p>
 
 # Installation of [**Jellyfin**](https://jellyfin.org) with OMV-Extras
 
