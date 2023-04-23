@@ -107,7 +107,7 @@ In the browser, go to `192.168.x.x:8096`
 Simply go to OMV GUI, System > omv-extras and click Portainer and click **Install**.
 
 <p align="center"
-   <img src="https://github.com/LathDevers/RasPi-OMV-Setup/blob/master/SCR-20230423-txpx.png" width="60%"/>
+   <img src="https://github.com/LathDevers/RasPi-OMV-Setup/blob/master/SCR-20230423-txpx.png" width="700"/>
 </p>
 
 OMV will redeploy portainer with the newest version
@@ -119,19 +119,19 @@ OMV will redeploy portainer with the newest version
 2. Click the name of the server (i. e. Jellfin, blue and underlined)
 
    <p align="center">
-      <img src="https://github.com/LathDevers/RasPi-OMV-Setup/blob/master/Screenshot%202023-04-23%20at%2022.30.47.png" width="80%"/>
+      <img src="https://github.com/LathDevers/RasPi-OMV-Setup/blob/master/Screenshot%202023-04-23%20at%2022.30.47.png" width="950"/>
    </p>
 
 3. At **Actions**, click **Recreate**
 
    <p align="center">
-      <img src="https://github.com/LathDevers/RasPi-OMV-Setup/blob/master/Screenshot%202023-04-23%20at%2022.30.57.png" width="80%"/>
+      <img src="https://github.com/LathDevers/RasPi-OMV-Setup/blob/master/Screenshot%202023-04-23%20at%2022.30.57.png" width="950"/>
    </p>
 
 4. Switch the **pull latest image** toggle ON
 
    <p align="center">
-      <img src="https://github.com/LathDevers/RasPi-OMV-Setup/blob/master/SCR-20230423-tluf.png" width="400"/>
+      <img src="https://github.com/LathDevers/RasPi-OMV-Setup/blob/master/SCR-20230423-tluf.png" width="450"/>
    </p>
 
 5. Wait until recreate is done
