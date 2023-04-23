@@ -102,6 +102,16 @@ In the browser, go to `192.168.x.x:8096`
 
 4. The rest you can just click through and you're done
 
+# Update Portainer
+
+Simply go to OMV GUI, System > omv-extras and click Portainer and click **Install**.
+
+<p align="center"
+   <img src="https://github.com/LathDevers/RasPi-OMV-Setup/blob/master/SCR-20230423-txpx.png" width="60%"/>
+</p>
+
+OMV will redeploy portainer with the newest version
+
 # Update Jellyfin Server
 
 1. In Portainer (`192.168.x.x:9000`) go to **Containers**
@@ -121,7 +131,7 @@ In the browser, go to `192.168.x.x:8096`
 4. Switch the **pull latest image** toggle ON
 
    <p align="center">
-      <img src="https://github.com/LathDevers/RasPi-OMV-Setup/blob/master/SCR-20230423-tluf.png" width="40%"/>
+      <img src="https://github.com/LathDevers/RasPi-OMV-Setup/blob/master/SCR-20230423-tluf.png" width="400"/>
    </p>
 
 5. Wait until recreate is done
