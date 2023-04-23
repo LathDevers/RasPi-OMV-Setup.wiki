@@ -104,7 +104,7 @@ In the browser, go to `192.168.x.x:8096`
 
 # Update Jellyfin Server
 
-1. In Portainer (`<ip-address>:9000`) go to **Containers**
+1. In Portainer (`192.168.x.x:9000`) go to **Containers**
 
 2. Click the name of the server (i. e. Jellfin, blue and underlined)
 
