@@ -1,6 +1,6 @@
 # How to enable AFP on OMV
 
-> ⚠️ SMB is preferred over AFP for Time Machine. [**Source**](https://support.apple.com/en-gb/guide/mac-help/mh15139/mac)
+> ⚠️ Update: SMB is preferred over AFP for Time Machine. [**Source**](https://support.apple.com/en-gb/guide/mac-help/mh15139/mac)
 
 **AFP** is the native file and printer sharing protocol for Macs and it supports many unique Mac attributes that are not supported by other protocols. So for the best performance, and 100% compatibility, **AFP** should be used. *([**Source**](https://www.helios.de/web/EN/news/AFP_vs_SMB-NFS.html))*
 
