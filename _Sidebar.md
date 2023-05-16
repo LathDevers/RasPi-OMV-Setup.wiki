@@ -8,7 +8,7 @@
 
    1.1 [**Extras**](OS-Setup-Extras)
 
-      - [Enable AFP (not recommended for Time Machine)](OS-Setup-Extras#how-to-enable-afp-on-omv)
+      - [Enable AFP](OS-Setup-Extras#how-to-enable-afp-on-omv) *(not recommended for Time Machine)*
       - [Install Wireguard (VPN)](OS-Setup-Extras#how-to-install-wireguard-vpn-in-docker)
       - [Create partitions on Linux](OS-Setup-Extras#create-partition-on-linux)
 
