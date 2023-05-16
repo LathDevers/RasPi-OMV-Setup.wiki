@@ -26,6 +26,9 @@
 
    3.1 [**Plugins**](Plugins)
 
+      - [Skip Intro](Plugins#skip-intro)
+      - [Flag overlay on posters](Plugins#language-flags-overlay-on-posters)
+
 4. [**Kodi settings**](Kodi-settings)
 
 ## Miscellaneous
