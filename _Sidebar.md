@@ -7,15 +7,17 @@
 1. [**OpenMediaVault setup**](How-to-set-up-OpenMediaVault-NAS-on-a-Raspberry-Pi)
 
    1.1 [**Extras**](OS-Setup-Extras)
-       - [Enable AFP (not recommended for Time Machine)](OS-Setup-Extras#how-to-enable-afp-on-omv)
-       - [Install Wireguard (VPN)](OS-Setup-Extras#how-to-install-wireguard-vpn-in-docker)
-       - [Create partitions on Linux](OS-Setup-Extras#create-partition-on-linux)
+
+      - [Enable AFP (not recommended for Time Machine)](OS-Setup-Extras#how-to-enable-afp-on-omv)
+      - [Install Wireguard (VPN)](OS-Setup-Extras#how-to-install-wireguard-vpn-in-docker)
+      - [Create partitions on Linux](OS-Setup-Extras#create-partition-on-linux)
 
 ## Media Servers
 
 2. [**Plex setup**](Installation-of-Plex-Media-Server)
 
 3. [**Jellyfin setup**](Installation-of-Jellyfin-Media-Server)
+
    - Install OMV-Extras
    - Install Portainer
    - Install  and set up Jellyfin
