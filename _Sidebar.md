@@ -31,7 +31,7 @@
 
 4. [**Kodi settings**](Kodi-settings)
 
-## Miscellaneous
+## Hardware
 
 5. [**RasPi settings**](Raspberry-Pi-Settings)
 
