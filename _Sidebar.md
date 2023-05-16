@@ -2,7 +2,7 @@
 
 ---
 
-## NAS
+## NAS OS
 
 1. [**OpenMediaVault setup**](How-to-set-up-OpenMediaVault-NAS-on-a-Raspberry-Pi)
 
