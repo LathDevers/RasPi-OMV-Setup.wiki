@@ -1,19 +1,19 @@
 <p align="center">
-<a href="https://github.com/jellyfin/jellyfin/releases">
-<img alt="Jellyfin" src="https://img.shields.io/github/release/jellyfin/jellyfin.svg?label=Jellyfin"/>
-</a>
-<a href="https://github.com/jellyfin/jellyfin-android/releases">
-<img alt="Jellyfin Android" src="https://img.shields.io/github/release/jellyfin/jellyfin-android.svg?label=Jellyfin%20Android"/>
-</a>
-<a href="https://github.com/jellyfin/jellyfin-expo/releases">
-<img alt="Jellyfin iOS" src="https://img.shields.io/github/release/jellyfin/jellyfin-expo.svg?label=Jellyfin%20iOS"/>
-</a>
-<a href="https://github.com/jellyfin/Swiftfin/releases">
-<img alt="Swiftfin" src="https://img.shields.io/github/release/jellyfin/Swiftfin?label=Swiftfin"/>
-</a>
-<a href="https://github.com/jellyfin/jarnedemeulemeester/findroid/releases">
-<img alt="Findroid" src="https://img.shields.io/github/release/jarnedemeulemeester/findroid.svg?label=Findroid"/>
-</a>
+   <a href="https://github.com/jellyfin/jellyfin/releases">
+      <img alt="Jellyfin" src="https://img.shields.io/github/release/jellyfin/jellyfin.svg?label=Jellyfin"/>
+   </a>
+   <a href="https://github.com/jellyfin/jellyfin-android/releases">
+      <img alt="Jellyfin Android" src="https://img.shields.io/github/release/jellyfin/jellyfin-android.svg?label=Jellyfin%20Android"/>
+   </a>
+   <a href="https://github.com/jellyfin/jellyfin-expo/releases">
+      <img alt="Jellyfin iOS" src="https://img.shields.io/github/release/jellyfin/jellyfin-expo.svg?label=Jellyfin%20iOS"/>
+   </a>
+   <a href="https://github.com/jellyfin/Swiftfin/releases">
+      <img alt="Swiftfin" src="https://img.shields.io/github/release/jellyfin/Swiftfin?label=Swiftfin"/>
+   </a>
+   <a href="https://github.com/jellyfin/jarnedemeulemeester/findroid/releases">
+      <img alt="Findroid" src="https://img.shields.io/github/release/jarnedemeulemeester/findroid.svg?label=Findroid"/>
+   </a>
 </p>
 
 <p align="center">
@@ -113,6 +113,10 @@ Simply go to OMV GUI, System > omv-extras and click Portainer and click **Instal
 OMV will redeploy Portainer with the newest version.
 
 # Update Jellyfin Server
+
+<a href="https://github.com/jellyfin/jellyfin/releases">
+   <img alt="Jellyfin" src="https://img.shields.io/github/release/jellyfin/jellyfin.svg?label=Jellyfin"/>
+</a>
 
 1. In Portainer (`192.168.x.x:9000`) go to **Containers**
 
