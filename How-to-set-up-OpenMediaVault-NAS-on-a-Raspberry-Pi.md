@@ -67,7 +67,9 @@ Follow the instructions in this somewhat complete [**tutorial**](https://www.you
     - **NFS** is for Linux/Mac
     - **AFP** is for Mac *(tried it, **SMB** is faster)*
 
-    enable **SMB VFS**?
+    > ⚠️ SMB is preferred over AFP for Time Machine. [**Source**](https://support.apple.com/en-gb/guide/mac-help/mh15139/mac)
+
+    > ❓ enable **SMB VFS**?
 
 > 🧐 Use **CMS** NAS drives, ***not*** **SMR**!
 
