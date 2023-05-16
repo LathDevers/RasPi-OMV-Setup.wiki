@@ -13,6 +13,11 @@
 2. [**Plex setup**](Installation-of-Plex-Media-Server)
 
 3. [**Jellyfin setup**](Installation-of-Jellyfin-Media-Server)
+   - Install OMV-Extras
+   - Install Portainer
+   - Install  and set up Jellyfin
+   - [Update Portainer](Installation-of-Jellyfin-Media-Server#Update-Portainer)
+   - [Update Jellyfin Server](Installation-of-Jellyfin-Media-Server#Update-Jellyfin-Server)
 
    3.1 [**Plugins**](Plugins)
 
