@@ -7,6 +7,9 @@
 1. [**OpenMediaVault setup**](How-to-set-up-OpenMediaVault-NAS-on-a-Raspberry-Pi)
 
    1.1 [**Extras**](OS-Setup-Extras)
+       - [Enable AFP (not recommended for Time Machine)](OS-Setup-Extras#how-to-enable-afp-on-omv)
+       - [Install Wireguard (VPN)](OS-Setup-Extras#how-to-install-wireguard-vpn-in-docker)
+       - [Create partitions on Linux](OS-Setup-Extras#create-partition-on-linux)
 
 ## Media Servers
 
