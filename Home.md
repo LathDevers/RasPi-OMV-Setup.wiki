@@ -24,7 +24,7 @@ If you store movies on your OMV NAS, you may want to set up your own home media 
 
 4. [**Kodi settings**](Kodi-settings)
 
-### Miscellaneous
+### Hardware options
 
 5. [**RasPi settings**](Raspberry-Pi-Settings)
 
