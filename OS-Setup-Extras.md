@@ -65,6 +65,11 @@ sudo mkntfs -f /dev/sdb2
 
 > ⚠️ The `parted mkpart` command does <u>not</u> make file system, even if you specify `ext4` and `ntfs` or other in the same line! Don't let it fool you!
 
+> May need to unmount disk
+> ```bash
+> sudo umount -fl /dev/sdb1
+> ```
+
 ### Useful commands
 
 ```bash
