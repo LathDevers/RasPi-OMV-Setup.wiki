@@ -145,13 +145,13 @@ You can create a custom command by creating a symbolic link (symlink) to your sc
 Rename the script:
 
 ```bash
-mv /usr/local/bin/custom_disk_usage.sh /usr/local/bin/diskusage
+sudo mv /usr/local/bin/custom_disk_usage.sh /usr/local/bin/diskusage
 ```
 
 Make sure the renamed script file has execute permission.
 
 ```bash
-chmod +x /usr/local/bin/diskusage
+sudo chmod +x /usr/local/bin/diskusage
 ```
 
 Now, you should be able to run your script using the new command:
