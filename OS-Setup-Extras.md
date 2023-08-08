@@ -106,8 +106,8 @@ declare -A folders=(
 )
 
 # Print header
-printf "%-7s %8s %10s %8s %-20s\n" "Name" "Capacity" "Available" "Use (%)" "Mounted On"
-echo "-------------------------------------------------------------"
+printf "%-6s  %8s  %9s  %3s  %-20s\n" "Name" "Capacity" "Available" "Use" "Mounted on"
+echo "--------------------------------------------------------------------------------------------"
 
 # Iterate through folders and print information
 for folder in "${!folders[@]}"; do
@@ -116,7 +116,7 @@ for folder in "${!folders[@]}"; do
     available=$(df -h "$folder" | awk 'NR==2 {print $4}')
     usage=$(df -h "$folder" | awk 'NR==2 {print $5}')
     mounted=$(df -h "$folder" | awk 'NR==2 {print $6}')
-    printf "%-7s %8s %10s %8s %-20s\n" "$name" "$full" "$available" "$usage" "$mounted"
+    printf "%-6s  %8s  %9s  %3s  %-20s\n" "$name" "$full" "$available" "$usage" "$mounted"
 done
 ```
 
