@@ -88,3 +88,74 @@ https://www.sciencedirect.com/topics/computer-science/primary-partition
 ```bash
 sudo apt update && sudo apt upgrade && sudo apt autoremove
 ```
+
+# Create a custom command
+
+Create a new `.sh` script in an IDE of your choice. *(You could e. g. create it in VS Code on you computer, then copy it to an SMB shared folder, if already set up)*
+
+```bash
+#!/bin/bash
+
+# Define an associative array with folder information
+declare -A folders=(
+    ["/"]="root"
+    ["/boot"]="boot"
+    ["/srv/dev-disk-by-uuid-10C4B9617AABC62B"]="dusty"
+    ["/srv/dev-disk-by-uuid-34F5EE1202469FF7"]="nasty"
+    ["/srv/dev-disk-by-uuid-32d98a4f-5c30-4c00-8057-9efd214e56d6"]="backup"
+)
+
+# Print header
+printf "%-7s %8s %10s %8s %-20s\n" "Name" "Capacity" "Available" "Use (%)" "Mounted On"
+echo "-------------------------------------------------------------"
+
+# Iterate through folders and print information
+for folder in "${!folders[@]}"; do
+    name="${folders[$folder]}"
+    full=$(df -h "$folder" | awk 'NR==2 {print $2}')
+    available=$(df -h "$folder" | awk 'NR==2 {print $4}')
+    usage=$(df -h "$folder" | awk 'NR==2 {print $5}')
+    mounted=$(df -h "$folder" | awk 'NR==2 {print $6}')
+    printf "%-7s %8s %10s %8s %-20s\n" "$name" "$full" "$available" "$usage" "$mounted"
+done
+```
+
+Name it for example to `custom_disk_usage.sh`.
+
+Give it execute permission.
+
+```bash
+chmod +x custom_disk_usage.sh
+```
+
+Move the script to a directory that's in your system's `PATH`, such as `/usr/local/bin/`
+
+```bash
+sudo mv custom_disk_usage.sh /usr/local/bin/
+```
+
+You can execute the script, by running the following command. (In any folder)
+
+```bash
+custom_disk_usage.sh
+```
+
+You can create a custom command by creating a symbolic link (symlink) to your script without the .sh extension and placing it in a directory that's in your system's PATH. This will allow you to run your script using a shorter command.
+
+Rename the script:
+
+```bash
+mv /usr/local/bin/custom_disk_usage.sh /usr/local/bin/diskusage
+```
+
+Make sure the renamed script file has execute permission.
+
+```bash
+chmod +x /usr/local/bin/diskusage
+```
+
+Now, you should be able to run your script using the new command:
+
+```bash
+diskusage
+```
