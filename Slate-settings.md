@@ -1,6 +1,8 @@
 # Turn off LEDs on Slate
 
-Sign into LuCI.\
+> As of firmware v4.3.6, turning on/off LEDs (even scheduling) is accessible in GL-iNet UI System -> Overview.
+
+Sign into LuCI.(`192.168.8.1/cgi-bin/luci`)\
 user: `root`\
 password: pwd of router
 
